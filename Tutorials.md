@@ -19,7 +19,7 @@ Technically, it must be in directory where execute '**make**' on
 
 ## Write your Makefile
 Let's start with a Makefile configuration. Say you will use ndr-build-env to build a project named '**SampleProj**'.<br/>
-For instance, if you want to execute '**make**' from '**/src**', you must write a '**/src/Makefile**' like below.
+If you want to execute '**make**' from '**/src**', you must write a '**/src/Makefile**' like below.
 
 ```Makefile
 PROJECT_NAME = SampleProj
