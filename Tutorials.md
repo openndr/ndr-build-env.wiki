@@ -18,7 +18,7 @@ You must put it in your project root directory. <br/>
 Technically, it must be in directory where execute '**make**' on
 
 ## Write your Makefile
-Let's start with a configuring Makefile. Say you will use ndr-build-env building a project.<br/>
+Let's start with a Makefile configuration. Say you will use ndr-build-env building a project.<br/>
 For instance, if you want to execute '**make**' from '**/src**', you must write a '**/src/Makefile**' like below.
 
 ```Makefile
