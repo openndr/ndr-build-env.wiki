@@ -8,7 +8,7 @@
 [More examples?](#more-examples?)<br/>
 
 ## Getting ndr-build-env
-The simplest way to get ndr-build-env is downloading the latest [release](https://github.com/openndr/ndr-build-env/releases). Download an 'ndr-build-env' compressed file; and then just extract it in your **project root directory**!
+The simplest way to get ndr-build-env is downloading the latest [release](https://github.com/openndr/ndr-build-env/releases). Download an 'ndr-build-env' compressed file; then just extract it in your **project root directory**!
 
 You can also use [git-submodule](https://git-scm.com/docs/git-submodule) to get ndr-build-env.
 
@@ -30,7 +30,7 @@ include $(CURDIR)/ndr-build-env/ndr.mkroot.mk
 ```
 
 And then, add components what you need.<br/>
-Here is a example case.
+Here is an example case.
 
 ### Example Project Information
 ```
@@ -55,7 +55,7 @@ int main (main.c : Entry)
 |---> int test_function (test.h : Declare)
 |---> int test_function (test.c : Define)
 ```
-In this case, write your Makefile like this.
+In this case, write your Makefiles like this.
 
 ### TestProject/Makefile
 ```Makefile
