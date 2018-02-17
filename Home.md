@@ -3,14 +3,14 @@
 <img src="https://avatars3.githubusercontent.com/u/19686401" align="center" />
 
 ## What is this?
-'ndr-build-env(https://github.com/openndr/ndr-build-env)' is a sub-component of '[ndrte](https://github.com/openndr/ndrte)' framework, that is the set of Makefile scripts for software development easier.It is distributed as a single directory; you don't need any preliminary works like installing it.<br/> **Just clone [it](https://github.com/openndr/ndr-build-env.git)!**
+'ndr-build-env(https://github.com/openndr/ndr-build-env)' is a sub-component of '[ndrte](https://github.com/openndr/ndrte)' framework, that is the set of Makefile scripts for software development more accessible. It is distributed as a single directory; you don't need any preliminary works like installing it.<br/> **Just clone [it](https://github.com/openndr/ndr-build-env.git)!**
 <br/>
 <br/>
 
 ## What environments does it support?
 ### Compiler
 * Only support GCC
-* clang, MSVC supporting is in plan
+* clang, MSVC supporting planned for later release
 
 ### Platform
 * Linux
