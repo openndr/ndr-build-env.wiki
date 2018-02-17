@@ -18,11 +18,11 @@ You must put it in your project root directory. <br/>
 Technically, it must be in directory where execute '**make**' on
 
 ## Write your Makefile
-Let's start with a Makefile configuration. Say you will use ndr-build-env building a project.<br/>
+Let's start with a Makefile configuration. Say you will use ndr-build-env building a project named '**SampleProj**'.<br/>
 For instance, if you want to execute '**make**' from '**/src**', you must write a '**/src/Makefile**' like below.
 
 ```Makefile
-PROJECT_NAME = project_name
+PROJECT_NAME = SampleProj
 
 # TODO: add your handling variables here
 
