@@ -130,5 +130,5 @@ Build complete [SimpleKernMod]
 
 ### Output Information
 ```
-Output Kernel Module : SimpleKernMod/native/kmod/SimpleKernMod.ko
+Output Kernel Module: SimpleKernMod/native/kmod/SimpleKernMod.ko
 ```
