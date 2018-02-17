@@ -5,7 +5,7 @@
 [Can put it where I want?](#can-put-it-where-i-want?)
 
 ## Getting ndr-build-env
-The simplest way to get 'ndr-build-env' is downloading the latest [release](https://github.com/openndr/ndr-build-env/releases). Download an 'ndr-build-env' compressed file; and then just extract it in your project root directory!
+The simplest way to get 'ndr-build-env' is downloading the latest [release](https://github.com/openndr/ndr-build-env/releases). Download an 'ndr-build-env' compressed file; and then just extract it in your **project root directory**!
 
 You can also use 'git submodule add' to get 'ndr-build-env'.
 
