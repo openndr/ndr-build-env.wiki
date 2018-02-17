@@ -65,7 +65,7 @@ Output libfile: SimpleStaticLib/native/include/SimpleStaticLib.a
 
 ### Known bugs
 * Name of **Output header** is invalid <br/>
-* In this example, we expected output header's name as '**SimpleStaticLib.h**', but it was 'libfile.h'.
+* In this example, we expected output header's name as '**SimpleStaticLib.h**', but it was '**libfile.h**'.
 * Bugfix is a Work in progress (v1.0.2-rc2)
 
 ## Simple Linux Kernel Module
